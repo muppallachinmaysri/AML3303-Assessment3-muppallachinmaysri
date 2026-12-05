@@ -1,0 +1,45 @@
+# ---- Secrets / credentials (NEVER commit)
+.env
+.aws/
+*.pem
+credentials*
+
+# ---- Datasets (the raw data lives in S3, not in git)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.csv
+!reports/*.csv
+
+# ---- MLflow tracking store & artifacts
+mlruns/
+mlartifacts/
+mlflow.db
+*.db
+
+# ---- Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Environments
+venv/
+.venv/
+env/
+.conda/
+
+# ---- Jupyter / IDE / OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Temporary files
+*.log
+*.tmp
+tmp/

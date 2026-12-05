@@ -1,0 +1,25 @@
+# Python 3.10 - 3.13
+# --- data access (AWS S3)
+boto3>=1.34
+s3fs>=2024.3.0
+python-dotenv>=1.0
+
+# --- data access (Azure Blob Storage, approved alternative to S3)
+azure-storage-blob>=12.19
+
+# --- data & modelling
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+xgboost>=2.0
+lightgbm>=4.3
+
+# --- experiment tracking
+mlflow>=3.0
+
+# --- visualisation & notebooks
+matplotlib>=3.8
+seaborn>=0.13
+pillow>=10.0
+jupyter>=1.0
+ipykernel>=6.29
