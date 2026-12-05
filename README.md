@@ -238,7 +238,7 @@ For the champion model, other logged metrics are: median absolute error $21.92, 
 ## 7. Screenshots
 
 **Raw dataset stored in Azure Blob Storage** (`staywisechinmay1` → container `airbnb` → `raw_data/listings.csv`)
-![Azure Blob Storage](images/00_azure_blob_storage.png)
+![Azure Blob Storage](images/00_azure_blob_storage.png.png)
 
 **MLflow records the Azure data source for every run** (`data_source` parameter)
 ![Azure data source in MLflow](images/04b_azure_data_source.png)
@@ -261,7 +261,7 @@ For the champion model, other logged metrics are: median absolute error $21.92, 
 ![Artifacts](images/05_best_run_artifacts.png)
 
 **Model Registry: `staywise-price-predictor` with the `@champion` alias**
-![Registered model](images/06_registered_model_champion.png)
+![Registered model](images/06_registered_model_champion.png.png)
 
 **Registered model version: description, tags, signature**
 ![Model version](images/07_model_version.png)
